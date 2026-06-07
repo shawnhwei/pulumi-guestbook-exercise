@@ -1,0 +1,8 @@
+name: pulumi-guestbook-exercise
+description: A minimal Python Pulumi program
+runtime: python
+main: src/
+template:
+  config:
+    kubernetes:namespace:
+      defualt: guestbook

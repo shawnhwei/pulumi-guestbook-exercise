@@ -1,0 +1,6 @@
+{
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"python-envs.defaultEnvManager": "ms-python.python:pipenv",
+	"editor.formatOnSave": true
+}
